@@ -1,9 +1,7 @@
 {
   "mst_assessments": [
-    "2026-27 - Odd | 02 - MIST | MEU - FOCSA - BCA(CC & SACS) | CET",
-    "2026-27 - Odd | 02 - MIST | MEU - FOCSA - BCA_Non _NEP | MST - 02",
-    "2026-27 - Odd | 02 - MIST | MEU - FOCSA - BCA | MST - 01",
-    "02 - MIST - MEU - FOCSA - BCA - 2025-26 - Odd -MST-2"
+    "02 - MIST - MEU - FOCSA - BCA - 2025-26 - Even - MST-2",
+    "02 - MIST - MEU - FOCSA - BCA - 2025-26 - Even - MST-1"
   ],
   "cia_details": [],
   "exam_results": {
@@ -117,5 +115,5 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 05:54:31"
+  "updated_at": "2026-12-18 11:16:57"
 }
