@@ -1,8 +1,8 @@
 {
   "overall_percentage": 81.78,
-  "total_slots": 14,
+  "total_slots": 15,
   "present_slots": 10,
-  "absent_slots": 4,
+  "absent_slots": 5,
   "subjects": [
     {
       "slot_type": "Theory",
@@ -19,12 +19,12 @@
       "slot_type": "Theory",
       "course_code": "25BCC130T",
       "course_name": "Principles of Virtualization",
-      "conducted": 2,
+      "conducted": 3,
       "present": 2,
-      "absent": 0,
-      "percentage": 100.0,
-      "is_low": false,
-      "recovery_needed": 0
+      "absent": 1,
+      "percentage": 66.67,
+      "is_low": true,
+      "recovery_needed": 1
     },
     {
       "slot_type": "Theory",
