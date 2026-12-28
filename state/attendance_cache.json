@@ -1,7 +1,7 @@
 {
   "overall_percentage": 81.78,
-  "total_slots": 19,
-  "present_slots": 15,
+  "total_slots": 20,
+  "present_slots": 16,
   "absent_slots": 4,
   "subjects": [
     {
@@ -74,8 +74,8 @@
       "slot_type": "Practical",
       "course_code": "25BCC160P",
       "course_name": "Server Operating System - II",
-      "conducted": 4,
-      "present": 4,
+      "conducted": 5,
+      "present": 5,
       "absent": 0,
       "percentage": 100.0,
       "is_low": false,
