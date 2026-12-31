@@ -1,7 +1,7 @@
 {
   "overall_percentage": 81.78,
-  "total_slots": 31,
-  "present_slots": 27,
+  "total_slots": 33,
+  "present_slots": 29,
   "absent_slots": 4,
   "subjects": [
     {
@@ -63,10 +63,10 @@
       "slot_type": "Theory",
       "course_code": "25BCC150T",
       "course_name": "Cloud Computing Applications - II",
-      "conducted": 6,
-      "present": 5,
+      "conducted": 7,
+      "present": 6,
       "absent": 1,
-      "percentage": 83.33,
+      "percentage": 85.71,
       "is_low": false,
       "recovery_needed": 0
     },
@@ -74,8 +74,8 @@
       "slot_type": "Practical",
       "course_code": "25BCC160P",
       "course_name": "Server Operating System - II",
-      "conducted": 7,
-      "present": 7,
+      "conducted": 8,
+      "present": 8,
       "absent": 0,
       "percentage": 100.0,
       "is_low": false,
